@@ -1,0 +1,47 @@
+// 樣式：讓按鈕融入 Google 深色與淺色主題
+const style = document.createElement('style');
+style.textContent = `
+  .save-md-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    margin-left: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: inherit;
+    border-radius: 18px;
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    background-color: transparent;
+    color: inherit;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    vertical-align: middle;
+  }
+  .save-md-btn:hover {
+    background-color: rgba(128, 128, 128, 0.15);
+    border-color: rgba(128, 128, 128, 0.5);
+    transform: scale(1.02);
+  }
+  .save-md-btn:active {
+    transform: scale(0.98);
+  }
+  .save-md-toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+    font-size: 14px;
+    z-index: 999999;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+`;
+document.head.appendChild(style);

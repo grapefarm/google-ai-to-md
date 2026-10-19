@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Google AI 摘要轉 Markdown",
+  "version": "1.0",
+  "description": "一鍵將 Google 搜尋的 AI 摘要轉為 Markdown 檔案並下載",
+  "icons": {},
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.google.com/search*",
+        "*://www.google.com.tw/search*",
+        "*://*.google.com/search*",
+        "*://*.google.com.tw/search*"
+      ],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
